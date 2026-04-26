@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pricing - NexaWeb Studio</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#690005",
+                    "on-secondary-container": "#b5b5b5",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "on-primary-fixed": "#022100",
+                    "tertiary-fixed": "#e5e2e1",
+                    "surface-bright": "#373a3b",
+                    "surface-tint": "#2ae500",
+                    "outline-variant": "#3c4b35",
+                    "inverse-primary": "#106e00",
+                    "on-surface": "#e1e3e4",
+                    "primary-container": "#39ff14",
+                    "surface-container-high": "#282a2b",
+                    "tertiary-container": "#e0dddc",
+                    "surface-variant": "#323536",
+                    "secondary-container": "#474747",
+                    "secondary-fixed-dim": "#c6c6c6",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary": "#313030",
+                    "surface-container-low": "#191c1d",
+                    "background": "#111415",
+                    "on-primary-container": "#107100",
+                    "surface-dim": "#111415",
+                    "on-primary": "#053900",
+                    "primary-fixed": "#79ff5b",
+                    "surface-container-lowest": "#0c0f10",
+                    "inverse-on-surface": "#2e3132",
+                    "error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#474747",
+                    "on-secondary": "#303030",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-primary-fixed-variant": "#095300",
+                    "primary": "#efffe3",
+                    "primary-fixed-dim": "#2ae500",
+                    "on-background": "#e1e3e4",
+                    "outline": "#85967c",
+                    "secondary-fixed": "#e2e2e2",
+                    "inverse-surface": "#e1e3e4",
+                    "surface-container": "#1d2021",
+                    "secondary": "#c6c6c6",
+                    "error": "#ffb4ab",
+                    "surface": "#111415",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "surface-container-highest": "#323536",
+                    "on-surface-variant": "#baccb0",
+                    "on-tertiary-container": "#626161",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "tertiary": "#fdf9f9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit-xs": "4px",
+                    "unit-md": "16px",
+                    "unit-lg": "32px",
+                    "margin": "32px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "unit-sm": "8px",
+                    "unit-xl": "64px"
+            },
+            "fontFamily": {
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "display-xl": [
+                            "Space Grotesk"
+                    ],
+                    "headline-lg": [
+                            "Space Grotesk"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "headline-md": [
+                            "Space Grotesk"
+                    ],
+                    "label-md": [
+                            "Space Grotesk"
+                    ]
+            },
+            "fontSize": {
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-xl": [
+                            "72px",
+                            {
+                                    "lineHeight": "80px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "56px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "500"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .neon-glow-primary {
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+        }
+        .neon-glow-primary-intense {
+            box-shadow: 0 0 30px rgba(57, 255, 20, 0.5);
+        }
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .bg-grid-pattern {
+            background-image: linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col relative overflow-x-hidden font-body-md">
+<!-- Decorative Background Elements -->
+<div class="fixed inset-0 z-0 pointer-events-none bg-grid-pattern"></div>
+<div class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[1000px] h-[500px] bg-primary-container/5 blur-[120px] rounded-full z-0 pointer-events-none"></div>
+<!-- TopNavBar Component -->
+<nav class="fixed top-0 w-full z-50 bg-black/80 dark:bg-black/80 backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(57,255,20,0.1)]">
+<div class="flex justify-between items-center px-8 h-20 max-w-full mx-auto">
+<!-- Brand Logo -->
+<a class="text-xl font-black text-lime-400 tracking-tighter" href="#">
+                NexaWeb Studio
+            </a>
+<!-- Desktop Navigation -->
+<ul class="hidden md:flex space-x-8 items-center">
+<li>
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300 active:scale-95 cubic-bezier(0.4, 0, 0.2, 1)" href="#">
+                        Home
+                    </a>
+</li>
+<li>
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300 active:scale-95 cubic-bezier(0.4, 0, 0.2, 1)" href="#">
+                        Services
+                    </a>
+</li>
+<li>
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300 active:scale-95 cubic-bezier(0.4, 0, 0.2, 1)" href="#">
+                        Portfolio
+                    </a>
+</li>
+<!-- Active Navigation Item -->
+<li>
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-lime-400 border-b-2 border-lime-400 pb-1 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300 active:scale-95 cubic-bezier(0.4, 0, 0.2, 1)" href="#">
+                        Pricing
+                    </a>
+</li>
+<li>
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300 active:scale-95 cubic-bezier(0.4, 0, 0.2, 1)" href="#">
+                        Contact
+                    </a>
+</li>
+</ul>
+<!-- Trailing Primary Action -->
+<div class="hidden md:block">
+<button class="bg-lime-400 text-black px-6 py-2 rounded font-space-grotesk uppercase tracking-widest text-sm font-bold hover:bg-white hover:text-black transition-colors duration-300 active:scale-95 cubic-bezier(0.4, 0, 0.2, 1) shadow-[0_0_15px_rgba(57,255,20,0.4)]">
+                    Start a Project
+                </button>
+</div>
+<!-- Mobile Menu Toggle (Simplified) -->
+<div class="md:hidden">
+<button class="text-lime-400 material-symbols-outlined">menu</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow z-10 pt-32 pb-24 px-gutter w-full max-w-container-max mx-auto flex flex-col items-center">
+<!-- Hero Section -->
+<header class="text-center mb-unit-xl max-w-3xl">
+<h1 class="font-display-xl text-display-xl text-on-surface mb-6">
+                Transparent Pricing for the <span class="text-primary-container">Future Web</span>.
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                We engineer high-performance digital experiences. Select a tier that aligns with your technical requirements and growth trajectory. No hidden fees. Pure performance.
+            </p>
+</header>
+<!-- Pricing Grid Layout -->
+<div class="w-full grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+<!-- Basic Tier -->
+<article class="bg-surface-container-low/60 glass-panel border border-white/10 rounded-xl p-8 flex flex-col h-full hover:border-primary-container/50 transition-colors duration-300">
+<div class="mb-8">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Basic</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">For emerging ventures establishing their digital footprint.</p>
+<div class="flex items-baseline gap-2">
+<span class="font-display-xl text-5xl text-on-surface font-bold">$30</span>
+<span class="font-body-md text-on-surface-variant">/mo</span>
+</div>
+</div>
+<ul class="flex flex-col gap-4 mb-10 flex-grow">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">1 High-Performance Landing Page</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Foundational SEO Architecture</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Standard Global Edge Hosting</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">48-hour Email Support SLA</span>
+</li>
+</ul>
+<button class="w-full py-4 rounded border border-primary-container text-primary-container font-label-md text-label-md uppercase tracking-widest hover:bg-primary-container/10 transition-colors duration-300">
+                    Deploy Basic
+                </button>
+</article>
+<!-- Standard Tier (Highlighted) -->
+<article class="bg-surface-container/90 glass-panel border border-primary-container rounded-xl p-10 flex flex-col h-[105%] relative z-10 neon-glow-primary">
+<!-- Highlight Badge -->
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary-container text-black px-4 py-1 rounded-full font-label-md text-xs uppercase tracking-widest font-bold">
+                    Most Popular
+                </div>
+<div class="mb-8">
+<h2 class="font-headline-md text-headline-md text-primary-container mb-2">Standard</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Engineered for scaling businesses requiring advanced functionality.</p>
+<div class="flex items-baseline gap-2">
+<span class="font-display-xl text-6xl text-on-surface font-bold">$80</span>
+<span class="font-body-md text-on-surface-variant">/mo</span>
+</div>
+</div>
+<ul class="flex flex-col gap-4 mb-10 flex-grow">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Up to 5 Custom React Pages</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Advanced Technical SEO Suite</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Premium Hosting with NVMe + CDN</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Custom Glassmorphism Animations</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Priority 12-hour Support SLA</span>
+</li>
+</ul>
+<button class="w-full py-4 rounded bg-primary-container text-black font-label-md text-label-md uppercase tracking-widest font-bold hover:bg-white transition-colors duration-300 neon-glow-primary">
+                    Deploy Standard
+                </button>
+</article>
+<!-- Premium Tier -->
+<article class="bg-surface-container-low/60 glass-panel border border-white/10 rounded-xl p-8 flex flex-col h-full hover:border-primary-container/50 transition-colors duration-300">
+<div class="mb-8">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Premium</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Enterprise-grade architecture for mission-critical web applications.</p>
+<div class="flex items-baseline gap-2">
+<span class="font-display-xl text-5xl text-on-surface font-bold">$150</span>
+<span class="font-body-md text-on-surface-variant">/mo</span>
+</div>
+</div>
+<ul class="flex flex-col gap-4 mb-10 flex-grow">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Unlimited Pages &amp; Components</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Full Stack E-commerce Integration</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Dedicated Bare Metal Server</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Custom API Development</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">24/7 Dedicated Support Channel</span>
+</li>
+</ul>
+<button class="w-full py-4 rounded border border-primary-container text-primary-container font-label-md text-label-md uppercase tracking-widest hover:bg-primary-container/10 transition-colors duration-300">
+                    Deploy Premium
+                </button>
+</article>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="w-full border-t border-white/10 py-12 bg-black dark:bg-black z-10 relative">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-8 max-w-7xl mx-auto">
+<!-- Brand & Copyright -->
+<div class="flex flex-col items-start justify-center gap-4">
+<span class="text-lg font-bold text-lime-400">
+                    NexaWeb Studio
+                </span>
+<p class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500">
+                    © 2024 NexaWeb Studio. Engineering the Future of the Web.
+                </p>
+</div>
+<!-- Footer Links -->
+<div class="flex flex-wrap items-center md:justify-end gap-x-6 gap-y-4">
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400 outline-none" href="#">
+                    Services
+                </a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400 outline-none" href="#">
+                    Portfolio
+                </a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400 outline-none" href="#">
+                    Pricing
+                </a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400 outline-none" href="#">
+                    Contact
+                </a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400 outline-none" href="#">
+                    Privacy
+                </a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400 outline-none" href="#">
+                    Terms
+                </a>
+</div>
+</div>
+</footer>
+</body></html>

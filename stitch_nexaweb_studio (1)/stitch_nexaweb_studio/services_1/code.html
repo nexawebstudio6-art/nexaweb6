@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services - NexaWeb Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#690005",
+                        "on-secondary-container": "#b5b5b5",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-primary-fixed": "#022100",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-bright": "#373a3b",
+                        "surface-tint": "#2ae500",
+                        "outline-variant": "#3c4b35",
+                        "inverse-primary": "#106e00",
+                        "on-surface": "#e1e3e4",
+                        "primary-container": "#39ff14",
+                        "surface-container-high": "#282a2b",
+                        "tertiary-container": "#e0dddc",
+                        "surface-variant": "#323536",
+                        "secondary-container": "#474747",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary": "#313030",
+                        "surface-container-low": "#191c1d",
+                        "background": "#111415",
+                        "on-primary-container": "#107100",
+                        "surface-dim": "#111415",
+                        "on-primary": "#053900",
+                        "primary-fixed": "#79ff5b",
+                        "surface-container-lowest": "#0c0f10",
+                        "inverse-on-surface": "#2e3132",
+                        "error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#474747",
+                        "on-secondary": "#303030",
+                        "on-secondary-fixed": "#1b1b1b",
+                        "on-primary-fixed-variant": "#095300",
+                        "primary": "#efffe3",
+                        "primary-fixed-dim": "#2ae500",
+                        "on-background": "#e1e3e4",
+                        "outline": "#85967c",
+                        "secondary-fixed": "#e2e2e2",
+                        "inverse-surface": "#e1e3e4",
+                        "surface-container": "#1d2021",
+                        "secondary": "#c6c6c6",
+                        "error": "#ffb4ab",
+                        "surface": "#111415",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface-container-highest": "#323536",
+                        "on-surface-variant": "#baccb0",
+                        "on-tertiary-container": "#626161",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "tertiary": "#fdf9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit-xs": "4px",
+                        "unit-md": "16px",
+                        "unit-lg": "32px",
+                        "margin": "32px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "unit-sm": "8px",
+                        "unit-xl": "64px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "display-xl": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Space Grotesk"],
+                        "label-md": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-xl": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .neon-glow:hover {
+            border-color: #39FF14;
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col relative overflow-x-hidden selection:bg-primary-container selection:text-background">
+<!-- Ambient Background Glows -->
+<div class="fixed top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">
+<div class="absolute -top-[20%] -right-[10%] w-[800px] h-[800px] rounded-full bg-primary-container/5 blur-[150px]"></div>
+<div class="absolute top-[40%] -left-[20%] w-[600px] h-[600px] rounded-full bg-primary-container/5 blur-[120px]"></div>
+</div>
+<!-- TopNavBar -->
+<nav class="bg-black/80 dark:bg-black/80 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-white/10 shadow-[0_0_20px_rgba(57,255,20,0.1)]">
+<div class="flex justify-between items-center px-8 h-20 max-w-full mx-auto">
+<div class="text-xl font-black text-lime-400 tracking-tighter">
+                NexaWeb Studio
+            </div>
+<ul class="hidden md:flex gap-8 items-center font-space-grotesk uppercase tracking-widest text-sm">
+<li>
+<a class="text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300" href="#">Home</a>
+</li>
+<li>
+<a class="text-lime-400 border-b-2 border-lime-400 pb-1 hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300" href="#">Services</a>
+</li>
+<li>
+<a class="text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300" href="#">Portfolio</a>
+</li>
+<li>
+<a class="text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300" href="#">Pricing</a>
+</li>
+<li>
+<a class="text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300" href="#">Contact</a>
+</li>
+</ul>
+<button class="hidden md:flex bg-primary-container text-background font-label-md text-label-md px-6 py-3 rounded-DEFAULT hover:shadow-[0_0_15px_rgba(57,255,20,0.5)] transition-all duration-300 active:scale-95 cubic-bezier(0.4, 0, 0.2, 1)">
+                Start a Project
+            </button>
+<!-- Mobile Menu Trigger -->
+<button class="md:hidden text-lime-400">
+<span class="material-symbols-outlined text-[28px]" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow z-10 pt-[120px] pb-unit-xl relative">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin mb-[120px] mt-unit-xl text-center md:text-left">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary-container/30 bg-primary-container/10 mb-unit-lg">
+<span class="material-symbols-outlined text-primary-container text-[16px]" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<span class="font-label-md text-label-md text-primary-container uppercase tracking-widest">Our Expertise</span>
+</div>
+<h1 class="font-display-xl text-display-xl text-on-surface mb-unit-md max-w-[800px]">
+                Engineering the <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-container to-emerald-400 drop-shadow-[0_0_12px_rgba(57,255,20,0.4)]">Digital Future</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[600px] mb-unit-lg">
+                We build high-performance web infrastructures designed to dominate. From conversion-obsessed landing pages to massive scalable e-commerce ecosystems, precision is our baseline.
+            </p>
+</section>
+<!-- Services Grid -->
+<section class="max-w-container-max mx-auto px-margin mb-[160px]">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service 1 -->
+<div class="glass-panel rounded-xl p-unit-lg transition-all duration-300 neon-glow group">
+<div class="w-14 h-14 rounded-lg bg-surface-container flex items-center justify-center border border-white/5 mb-unit-lg group-hover:bg-primary-container/10 transition-colors duration-300">
+<span class="material-symbols-outlined text-[32px] text-primary-container" style="font-variation-settings: 'FILL' 0;">rocket_launch</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-unit-sm">Landing Pages</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-unit-md">
+                        Laser-focused single pages engineered entirely around conversion metrics. Blistering load times, persuasive architecture, and flawless mobile execution to turn traffic into pipeline.
+                    </p>
+<ul class="space-y-3 mt-unit-md pt-unit-md border-t border-white/5">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">A/B Testing Ready</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Sub-second Load Speeds</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">CRM Integration Hub</span>
+</li>
+</ul>
+</div>
+<!-- Service 2 -->
+<div class="glass-panel rounded-xl p-unit-lg transition-all duration-300 neon-glow group relative overflow-hidden">
+<!-- Subtle highlight for primary service -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/5 rounded-bl-full -mr-8 -mt-8 pointer-events-none group-hover:bg-primary-container/10 transition-colors duration-300"></div>
+<div class="w-14 h-14 rounded-lg bg-surface-container flex items-center justify-center border border-white/5 mb-unit-lg group-hover:bg-primary-container/10 transition-colors duration-300 relative z-10">
+<span class="material-symbols-outlined text-[32px] text-primary-container" style="font-variation-settings: 'FILL' 0;">domain</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-unit-sm relative z-10">Business Websites</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-unit-md relative z-10">
+                        Commanding digital headquarters for modern enterprises. We construct scalable, secure, and easily manageable platforms that articulate your authority and streamline your operations.
+                    </p>
+<ul class="space-y-3 mt-unit-md pt-unit-md border-t border-white/5 relative z-10">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Headless CMS Architecture</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Enterprise-grade Security</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Technical SEO Core</span>
+</li>
+</ul>
+</div>
+<!-- Service 3 -->
+<div class="glass-panel rounded-xl p-unit-lg transition-all duration-300 neon-glow group">
+<div class="w-14 h-14 rounded-lg bg-surface-container flex items-center justify-center border border-white/5 mb-unit-lg group-hover:bg-primary-container/10 transition-colors duration-300">
+<span class="material-symbols-outlined text-[32px] text-primary-container" style="font-variation-settings: 'FILL' 0;">storefront</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-unit-sm">E-commerce Stores</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-unit-md">
+                        Frictionless shopping experiences designed to maximize Average Order Value. We build robust digital storefronts capable of handling high traffic spikes and complex inventory logic.
+                    </p>
+<ul class="space-y-3 mt-unit-md pt-unit-md border-t border-white/5">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Custom Cart Logic</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Payment Gateway Agnostic</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Inventory ERP Sync</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- The Process Deep Dive -->
+<section class="max-w-container-max mx-auto px-margin mb-[120px]">
+<div class="text-center mb-unit-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Execution Protocol</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-unit-sm">How we transform concepts into deployed assets.</p>
+</div>
+<div class="relative max-w-[800px] mx-auto pl-unit-xl md:pl-[50%]">
+<!-- Center Line for desktop, Left Line for mobile -->
+<div class="absolute top-0 bottom-0 left-unit-lg md:left-1/2 w-px bg-gradient-to-b from-primary-container/0 via-primary-container/50 to-primary-container/0"></div>
+<!-- Process Step 1 -->
+<div class="relative w-full md:w-[calc(100%-40px)] md:-ml-[calc(100%-40px)] md:pr-12 md:text-right mb-unit-xl group">
+<div class="absolute top-0 left-[-40px] md:left-auto md:right-[-48px] w-4 h-4 rounded-full bg-surface border-2 border-primary-container z-10 shadow-[0_0_10px_rgba(57,255,20,0.5)] group-hover:bg-primary-container transition-colors duration-300"></div>
+<div class="glass-panel p-unit-md rounded-lg inline-block text-left w-full">
+<div class="flex items-center gap-3 mb-2 md:flex-row-reverse md:justify-end">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 0;">target</span>
+<span class="font-label-md text-label-md text-primary-container tracking-widest uppercase">Phase 01</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">Discovery &amp; Architecture</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We dismantle your requirements and map the optimal tech stack. This phase yields strict wireframes, database schemas, and a comprehensive project roadmap.</p>
+</div>
+</div>
+<!-- Process Step 2 -->
+<div class="relative w-full md:pl-12 mb-unit-xl group">
+<div class="absolute top-0 left-[-40px] md:left-[-8px] w-4 h-4 rounded-full bg-surface border-2 border-primary-container z-10 shadow-[0_0_10px_rgba(57,255,20,0.5)] group-hover:bg-primary-container transition-colors duration-300"></div>
+<div class="glass-panel p-unit-md rounded-lg inline-block w-full">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 0;">design_services</span>
+<span class="font-label-md text-label-md text-primary-container tracking-widest uppercase">Phase 02</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">High-Fidelity Design</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Translating wireframes into a striking visual language. We establish the design system, define interaction models, and ensure the UI commands attention while retaining perfect usability.</p>
+</div>
+</div>
+<!-- Process Step 3 -->
+<div class="relative w-full md:w-[calc(100%-40px)] md:-ml-[calc(100%-40px)] md:pr-12 md:text-right mb-unit-xl group">
+<div class="absolute top-0 left-[-40px] md:left-auto md:right-[-48px] w-4 h-4 rounded-full bg-surface border-2 border-primary-container z-10 shadow-[0_0_10px_rgba(57,255,20,0.5)] group-hover:bg-primary-container transition-colors duration-300"></div>
+<div class="glass-panel p-unit-md rounded-lg inline-block text-left w-full">
+<div class="flex items-center gap-3 mb-2 md:flex-row-reverse md:justify-end">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 0;">code_blocks</span>
+<span class="font-label-md text-label-md text-primary-container tracking-widest uppercase">Phase 03</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">Development &amp; Integration</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Writing clean, modular code. Frontend interfaces are brought to life with precision, while robust backend APIs are engineered for security and lightning-fast data retrieval.</p>
+</div>
+</div>
+<!-- Process Step 4 -->
+<div class="relative w-full md:pl-12 group">
+<div class="absolute top-0 left-[-40px] md:left-[-8px] w-4 h-4 rounded-full bg-surface border-2 border-primary-container z-10 shadow-[0_0_10px_rgba(57,255,20,0.5)] group-hover:bg-primary-container transition-colors duration-300"></div>
+<div class="glass-panel p-unit-md rounded-lg inline-block w-full">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 0;">speed</span>
+<span class="font-label-md text-label-md text-primary-container tracking-widest uppercase">Phase 04</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">QA &amp; Deployment</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Rigorous stress testing across devices and browsers. Once performance metrics exceed our baseline, we execute a zero-downtime deployment to production servers.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-container-max mx-auto px-margin">
+<div class="glass-panel rounded-xl p-[64px] text-center relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/10 to-transparent pointer-events-none"></div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-unit-md relative z-10">Ready to build the future?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-unit-lg max-w-[500px] mx-auto relative z-10">Stop compromising on digital infrastructure. Partner with NexaWeb Studio to architect a platform that performs.</p>
+<button class="relative z-10 bg-primary-container text-background font-label-md text-label-md px-8 py-4 rounded-DEFAULT hover:shadow-[0_0_20px_rgba(57,255,20,0.6)] transition-all duration-300">
+                    Initiate Project
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-black dark:bg-black w-full border-t border-white/5 border-white/10 py-12 z-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-8 max-w-7xl mx-auto">
+<div class="flex flex-col gap-4">
+<div class="text-lg font-bold text-lime-400">
+                    NexaWeb Studio
+                </div>
+<p class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500">
+                    © 2024 NexaWeb Studio. Engineering the Future of the Web.
+                </p>
+</div>
+<div class="flex flex-wrap gap-x-6 gap-y-3 md:justify-end items-start font-space-grotesk text-xs uppercase tracking-wider">
+<a class="text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Services</a>
+<a class="text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Portfolio</a>
+<a class="text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Pricing</a>
+<a class="text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Contact</a>
+<a class="text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Privacy</a>
+<a class="text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Terms</a>
+</div>
+</div>
+</footer>
+</body></html>

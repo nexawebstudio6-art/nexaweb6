@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NexaWeb Studio - Engineering the Future of the Web</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#690005",
+                        "on-secondary-container": "#b5b5b5",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-primary-fixed": "#022100",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-bright": "#373a3b",
+                        "surface-tint": "#2ae500",
+                        "outline-variant": "#3c4b35",
+                        "inverse-primary": "#106e00",
+                        "on-surface": "#e1e3e4",
+                        "primary-container": "#39ff14",
+                        "surface-container-high": "#282a2b",
+                        "tertiary-container": "#e0dddc",
+                        "surface-variant": "#323536",
+                        "secondary-container": "#474747",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary": "#313030",
+                        "surface-container-low": "#191c1d",
+                        "background": "#111415",
+                        "on-primary-container": "#107100",
+                        "surface-dim": "#111415",
+                        "on-primary": "#053900",
+                        "primary-fixed": "#79ff5b",
+                        "surface-container-lowest": "#0c0f10",
+                        "inverse-on-surface": "#2e3132",
+                        "error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#474747",
+                        "on-secondary": "#303030",
+                        "on-secondary-fixed": "#1b1b1b",
+                        "on-primary-fixed-variant": "#095300",
+                        "primary": "#efffe3",
+                        "primary-fixed-dim": "#2ae500",
+                        "on-background": "#e1e3e4",
+                        "outline": "#85967c",
+                        "secondary-fixed": "#e2e2e2",
+                        "inverse-surface": "#e1e3e4",
+                        "surface-container": "#1d2021",
+                        "secondary": "#c6c6c6",
+                        "error": "#ffb4ab",
+                        "surface": "#111415",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface-container-highest": "#323536",
+                        "on-surface-variant": "#baccb0",
+                        "on-tertiary-container": "#626161",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "tertiary": "#fdf9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit-xs": "4px",
+                        "unit-md": "16px",
+                        "unit-lg": "32px",
+                        "margin": "32px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "unit-sm": "8px",
+                        "unit-xl": "64px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "display-xl": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Space Grotesk"],
+                        "label-md": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-xl": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-black/80 dark:bg-black/80 backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(57,255,20,0.1)] transition-all duration-300">
+<div class="flex justify-between items-center px-8 h-20 max-w-full mx-auto">
+<div class="text-xl font-black text-lime-400 tracking-tighter">NexaWeb Studio</div>
+<div class="hidden md:flex items-center gap-unit-md">
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-lime-400 border-b-2 border-lime-400 pb-1" href="#">Home</a>
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300" href="#">Services</a>
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300" href="#">Portfolio</a>
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300" href="#">Pricing</a>
+<a class="font-space-grotesk uppercase tracking-widest text-sm text-gray-400 hover:text-white hover:text-lime-400 hover:drop-shadow-[0_0_8px_#39FF14] transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="hidden md:inline-flex items-center justify-center bg-primary-container text-black font-label-md text-label-md px-6 py-3 rounded active:scale-95 cubic-bezier(0.4, 0, 0.2, 1) hover:shadow-[0_0_15px_rgba(57,255,20,0.4)] transition-all">Start a Project</button>
+<button class="md:hidden text-primary-container">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-24 pb-24">
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center justify-center px-margin py-unit-xl overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 to-background z-10"></div>
+<img alt="Futuristic abstract digital network connections with glowing neon green accents against a deep black background" class="w-full h-full object-cover opacity-30" data-alt="Futuristic abstract digital network connections with glowing neon green accents against a deep black background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh1gh-TrN2ua1dRvPDRls3A21g8paNEvt41eXr402AtNRSVZGWZfEZhm97DTx_8TldO3eBl6wuwFGaBoDgTAyU3ReZ7u-4GndN5-X7WxjU41HRiISNnl217hLBZUH43Sb9ymryh2Hr6iy_63NQS54HtkbP-IDI3f9qpr7RlRNZgd2D1tNxSn7H4C3IRJ57ValnZSvmZQOfhxu1LLoOQeAEEEiSsoBI8oS9CsuAe1a4qA5oBybho_OigTw54A8NOiklSj7S8VrEFaqB"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto text-center flex flex-col items-center gap-unit-md">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-container/10 border border-primary-container/30 text-primary-container font-label-md text-label-md mb-unit-sm">
+<span class="material-symbols-outlined text-sm">rocket_launch</span>
+<span>Next-Gen Web Solutions</span>
+</div>
+<h1 class="font-display-xl text-display-xl text-on-background max-w-4xl drop-shadow-2xl">
+                    We Build Websites That <span class="text-primary-container drop-shadow-[0_0_15px_rgba(57,255,20,0.5)]">Grow Your Business</span> 🚀
+                </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mt-4">
+                    Modern, Fast &amp; Affordable Web Solutions engineered for high performance and optimal user conversion.
+                </p>
+<div class="flex flex-col sm:flex-row gap-unit-sm mt-unit-lg">
+<button class="bg-primary-container text-black font-label-md text-label-md px-8 py-4 rounded hover:shadow-[0_0_20px_rgba(57,255,20,0.6)] transition-all duration-300">
+                        Get Your Website
+                    </button>
+<button class="bg-transparent text-primary-container border border-primary-container font-label-md text-label-md px-8 py-4 rounded hover:bg-primary-container/10 hover:shadow-[0_0_15px_rgba(57,255,20,0.3)] transition-all duration-300 flex items-center gap-2">
+                        View Portfolio
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-unit-xl px-margin max-w-container-max mx-auto">
+<div class="text-center mb-unit-lg">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Our Services</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto">Precision-engineered solutions tailored for modern digital ecosystems.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service Card 1 -->
+<div class="group bg-surface-container-low backdrop-blur-md rounded-xl p-unit-md border border-white/5 hover:border-primary-container hover:shadow-[0_0_15px_rgba(57,255,20,0.2)] transition-all duration-300">
+<div class="w-12 h-12 rounded bg-primary-container/10 flex items-center justify-center mb-unit-sm">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">web</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">Landing Pages</h3>
+<p class="font-body-md text-body-md text-secondary mb-4">High-converting single pages optimized for specific campaigns and maximum lead generation.</p>
+<a class="inline-flex items-center gap-1 text-primary-container font-label-md text-label-md group-hover:gap-2 transition-all" href="#">Learn more <span class="material-symbols-outlined text-sm">arrow_right_alt</span></a>
+</div>
+<!-- Service Card 2 -->
+<div class="group bg-surface-container-low backdrop-blur-md rounded-xl p-unit-md border border-white/5 hover:border-primary-container hover:shadow-[0_0_15px_rgba(57,255,20,0.2)] transition-all duration-300">
+<div class="w-12 h-12 rounded bg-primary-container/10 flex items-center justify-center mb-unit-sm">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">domain</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">Business Websites</h3>
+<p class="font-body-md text-body-md text-secondary mb-4">Comprehensive digital presences designed to establish authority and streamline customer engagement.</p>
+<a class="inline-flex items-center gap-1 text-primary-container font-label-md text-label-md group-hover:gap-2 transition-all" href="#">Learn more <span class="material-symbols-outlined text-sm">arrow_right_alt</span></a>
+</div>
+<!-- Service Card 3 -->
+<div class="group bg-surface-container-low backdrop-blur-md rounded-xl p-unit-md border border-white/5 hover:border-primary-container hover:shadow-[0_0_15px_rgba(57,255,20,0.2)] transition-all duration-300">
+<div class="w-12 h-12 rounded bg-primary-container/10 flex items-center justify-center mb-unit-sm">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">storefront</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">E-commerce Stores</h3>
+<p class="font-body-md text-body-md text-secondary mb-4">Robust, secure online storefronts built to scale and optimize the digital shopping experience.</p>
+<a class="inline-flex items-center gap-1 text-primary-container font-label-md text-label-md group-hover:gap-2 transition-all" href="#">Learn more <span class="material-symbols-outlined text-sm">arrow_right_alt</span></a>
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="py-unit-xl px-margin bg-surface-container-lowest border-y border-white/5">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-unit-lg gap-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-2">Featured Projects</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-xl">A selection of our recent work across various industries.</p>
+</div>
+<button class="bg-transparent text-primary-container border border-primary-container/30 font-label-md text-label-md px-6 py-2 rounded hover:bg-primary-container/10 transition-all duration-300">View All Projects</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Portfolio Item 1 -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container border border-white/5">
+<div class="aspect-[4/3] w-full overflow-hidden">
+<img alt="High-end modern restaurant interior with warm lighting and elegant table settings" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High-end modern restaurant interior with warm lighting and elegant table settings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzXec_wODDJ6OzIMz75oErnEVjN9uyyDYMrpnv0hYdPsm7RyeUxv_25yqYx9tJjf_dK6IyVK8SP6B-mFaldlA_3glGo23P3HQ4E2S3MP4FMH7IGKkbKz9gJAv25Az2gnOJyUEn8SLcgBPBYIgBywwvPTTjMjP-6eKm-neAzZmzQA1aNg9gxo4z20VTZW1h67mCb_iA8dOohyKK4a5g0WscRfzlJahmzgcXZ9YEnzsoiHE55stKhmuBk-WHEpdqsR2Vaff0IutkY8iA"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-unit-md">
+<div class="flex gap-2 mb-2">
+<span class="bg-primary-container/20 text-primary-container text-xs px-2 py-1 rounded">Next.js</span>
+<span class="bg-primary-container/20 text-primary-container text-xs px-2 py-1 rounded">Tailwind</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">Gourmet Haven</h3>
+<p class="font-body-md text-body-md text-gray-300">Restaurant Website</p>
+</div>
+</div>
+<!-- Portfolio Item 2 -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container border border-white/5">
+<div class="aspect-[4/3] w-full overflow-hidden">
+<img alt="Modern university campus building with glass facade under bright blue sky" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern university campus building with glass facade under bright blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxui-hDJxbtKifuaXIFO9WVuXM1Zadc43VliaiNLvSamTzybDg4xYWWOi3v3VigAlvsup6hcKg1wAnXOclkp9voE1xSSkjADCzLZsek_biZTkcCc-2vrg0GDmXCy99ISnaI-TYPiikaZDJ-_IKLNgvtoSIYZQG-UBxNOSLs36aLecjrUcb_PsYpp4G1fTJF9H9-xfBCJtwhgR2FWxQZY07Y8uijJstQcxms1UKwukibCYl_oUJ2Un_FiZfPp9wHELlMW0AtOxOyyT2"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-unit-md">
+<div class="flex gap-2 mb-2">
+<span class="bg-primary-container/20 text-primary-container text-xs px-2 py-1 rounded">React</span>
+<span class="bg-primary-container/20 text-primary-container text-xs px-2 py-1 rounded">CMS</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">Apex Academy</h3>
+<p class="font-body-md text-body-md text-gray-300">School Website</p>
+</div>
+</div>
+<!-- Portfolio Item 3 -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container border border-white/5">
+<div class="aspect-[4/3] w-full overflow-hidden">
+<img alt="Minimalist retail clothing store interior with modern aesthetic and soft lighting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist retail clothing store interior with modern aesthetic and soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQGzT9Fb5oqasxB84P6jvo6naotmKKeeYkxKuwXiUdjFqbkdnxLdZNyG6tC4XENz2JIA4zXjauHLKmYYGW8s1KTwUUTSQGoL2TA4MKE8NrAsMHq-PSPuCGuqJUYTHsz0p7kwm9LLWlohaBn8LxsHzeRLPg0IUzyCjKFzp2fnvoDeDZGHuB09E6R05m42Iw7sM6ZMJVB1ngHkKCxkdGtYKW2Y9THmrzhPbIU1M_wJdSyXRZyuZ9O0HV6I2bg6KMJrYDjh9UO4RZQW1z"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-unit-md">
+<div class="flex gap-2 mb-2">
+<span class="bg-primary-container/20 text-primary-container text-xs px-2 py-1 rounded">Shopify</span>
+<span class="bg-primary-container/20 text-primary-container text-xs px-2 py-1 rounded">Headless</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">Urban Threads</h3>
+<p class="font-body-md text-body-md text-gray-300">Online Store</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-unit-xl px-margin max-w-container-max mx-auto">
+<div class="text-center mb-unit-lg">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Client Success</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="bg-surface-container-low backdrop-blur-md rounded-xl p-unit-md border border-white/5">
+<div class="flex items-center gap-2 mb-4 text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-background mb-6 italic">"NexaWeb completely transformed our digital presence. The new e-commerce platform is blazing fast, and our conversion rates have jumped by 40% in just two months."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Professional portrait of a male corporate executive smiling slightly against a gray background" class="w-full h-full object-cover" data-alt="Professional portrait of a male corporate executive smiling slightly against a gray background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD6G_eBqN68Wm4MAsNUHc8z_3O5Q60JnR0M6VqLmbEu4LoR49XPteqO3EGd8VZpmsQ4jKR7tUe49zDNTrSFZQhqb1Ey0Tvl1Bnp8oKpXGaM2X3JIU30TsQQV8PQdHjZojDrbK-bWrIhSFUoQZXeIUYAUOohVpcQ6ML13FDu5mLFF0SCZH9tT4aOni71GPj-z_d48c0oytNmZCgfA3HfujPDCWrbS4T4KOTel8ZsDqionPHcL2x_nsVqtnb4bCRug08ki6IDxBLAwpR"/>
+</div>
+<div>
+<h4 class="font-headline-md text-body-md font-semibold text-on-background">Marcus Thorne</h4>
+<p class="font-body-md text-body-md text-secondary text-sm">CEO, Urban Threads</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low backdrop-blur-md rounded-xl p-unit-md border border-white/5">
+<div class="flex items-center gap-2 mb-4 text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-background mb-6 italic">"The team at NexaWeb understood exactly what we needed. They delivered a sleek, modern site that captures our restaurant's vibe perfectly."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Professional portrait of a female entrepreneur with warm smile in a modern office setting" class="w-full h-full object-cover" data-alt="Professional portrait of a female entrepreneur with warm smile in a modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo4dPVRAV6nfTAjtRuvAzz8ecNJ37GNTCKlzknBFajb0h4mh2s0m075qG-vqeynevHmCUESsMEBWlSbvLZSr3uwMPHfNT3Xw2TI_wDk42QzWt99XVbvaZsfaCOauI6f3TRHFN-VuZ00DyjYD9BuKXzhmjODQlTlexG7QilrxGIO735fEiMtfOrqVar5Z836u82963uFRByEkFfqBOfVO5r3C1XarKrMaXHlWf5-y5s-V2r8wL1uDLSOdoJWGeptpRn9XJukcaYrrC7"/>
+</div>
+<div>
+<h4 class="font-headline-md text-body-md font-semibold text-on-background">Elena Rostova</h4>
+<p class="font-body-md text-body-md text-secondary text-sm">Founder, Gourmet Haven</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-unit-xl px-margin max-w-container-max mx-auto">
+<div class="bg-gradient-to-br from-surface-container to-background rounded-2xl p-unit-lg text-center border border-primary-container/20 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4 relative z-10">Ready to Elevate Your Web Presence?</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto mb-unit-lg relative z-10">Join the forward-thinking brands that trust NexaWeb Studio to engineer their digital future.</p>
+<button class="bg-primary-container text-black font-label-md text-label-md px-8 py-4 rounded hover:shadow-[0_0_20px_rgba(57,255,20,0.6)] transition-all duration-300 relative z-10">
+                    Start Your Project Today
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-white/5 py-12 bg-black dark:bg-black">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-8 max-w-7xl mx-auto">
+<div>
+<div class="text-lg font-bold text-lime-400 mb-4">NexaWeb Studio</div>
+<p class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500">© 2024 NexaWeb Studio. Engineering the Future of the Web.</p>
+</div>
+<div class="flex flex-wrap gap-x-6 gap-y-2 md:justify-end items-center">
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Services</a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Portfolio</a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Pricing</a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Contact</a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Privacy</a>
+<a class="font-space-grotesk text-xs uppercase tracking-wider text-gray-500 hover:text-lime-400 transition-colors duration-200 focus:ring-1 focus:ring-lime-400" href="#">Terms</a>
+</div>
+</div>
+</footer>
+</body></html>
